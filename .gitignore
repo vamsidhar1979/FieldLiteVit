@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+splits_local/
+runs/
+*.pt
+*.onnx
+.ipynb_checkpoints/
+.DS_Store

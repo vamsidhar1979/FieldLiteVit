@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or the split files, please cite the paper."
+title: "FieldLiteViT: code and leakage-audited splits for lab-to-field plant disease recognition"
+authors:
+  - family-names: Enireddy
+    given-names: Vamsidhar
+    affiliation: "Koneru Lakshmaiah Education Foundation"
+  # add co-authors here
+license: MIT
+repository-code: "https://github.com/<your-account>/FieldLiteViT"
+preferred-citation:
+  type: article
+  title: "A Lightweight Hybrid Vision Transformer for Lab-to-Field Plant Disease Recognition: A Leakage-Audited Study"
+  authors:
+    - family-names: Enireddy
+      given-names: Vamsidhar
+  year: 2026
+  status: submitted
