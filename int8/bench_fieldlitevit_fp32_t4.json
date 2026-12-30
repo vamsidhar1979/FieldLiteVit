@@ -1,0 +1,1 @@
+{"onnx": "fieldlitevit_fp32.onnx", "size_MB": 20.006266, "median_ms": 25.5544144997657, "p90_ms": 27.318132599975797, "peak_rss_MB": 126.765625, "threads": 4, "device": "kaggle_cpu"}

@@ -1,0 +1,1 @@
+{"onnx": "fieldlitevit_full_entropy.onnx", "size_MB": 5.839526, "median_ms": 78.95481399987148, "p90_ms": 84.47689419995186, "peak_rss_MB": 137.9453125, "threads": 4, "device": "kaggle_cpu"}

@@ -1,0 +1,1 @@
+{"onnx": "mobilevit_s_std_fp32.onnx", "size_MB": 20.006266, "median_ms": 25.737756500120668, "p90_ms": 28.821024699982445, "peak_rss_MB": 129.6640625, "threads": 4, "device": "kaggle_cpu"}

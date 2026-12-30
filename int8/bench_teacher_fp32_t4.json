@@ -1,0 +1,1 @@
+{"onnx": "teacher_fp32.onnx", "size_MB": 111.441884, "median_ms": 50.64115350000975, "p90_ms": 54.95336349972604, "peak_rss_MB": 250.84765625, "threads": 4, "device": "kaggle_cpu"}
